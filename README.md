@@ -139,6 +139,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0227-basic-calculator-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0739-daily-temperatures) |
@@ -296,6 +297,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0332-reconstruct-itinerary](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0332-reconstruct-itinerary) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0463-island-perimeter) |
+| [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0498-diagonal-traverse) |
 | [0539-minimum-time-difference](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0539-minimum-time-difference) |
 | [0540-single-element-in-a-sorted-array](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0540-single-element-in-a-sorted-array) |
@@ -568,6 +570,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0187-repeated-dna-sequences](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0594-longest-harmonious-subsequence](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0594-longest-harmonious-subsequence) |
 | [0763-partition-labels](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0763-partition-labels) |
 | [0820-short-encoding-of-words](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0820-short-encoding-of-words) |
@@ -647,6 +650,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 |  |
 | ------- |
 | [0402-remove-k-digits](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Iterator
