@@ -1,17 +1,11 @@
 class Solution:
-    def isValid(self, s: str) -> bool:
-        if len(s)%2!=0:
-            return False
-        stack=[]
-        dic={
-            '{':'}',
-            '[':']',
-            '(':')'
-        }
-        for i in s:
-            if i in dic:
-                stack.append(i)
+    def isValid(self,s):
+        stack = []
+        pairs = {')': '(', ']': '[', '}': '{'}
+        for ch in s:
+            if ch in '([{':
+                stack.append(ch)
             else:
-                if not stack or dic[stack.pop()]!=i:
+                if not stack or stack.pop() != pairs[ch]:
                     return False
-        return len(stack)==0
+        return not stack   # empty = balanced
