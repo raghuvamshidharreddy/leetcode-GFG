@@ -41,6 +41,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0100-same-tree) |
@@ -179,6 +180,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0022-generate-parentheses](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0076-minimum-window-substring) |
+| [0079-word-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0079-word-search) |
 | [0187-repeated-dna-sequences](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0187-repeated-dna-sequences) |
 | [0224-basic-calculator](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0227-basic-calculator-ii) |
@@ -235,6 +237,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0039-combination-sum](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0039-combination-sum) |
 | [0077-combinations](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0257-binary-tree-paths) |
@@ -283,6 +286,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0064-minimum-path-sum](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -556,6 +560,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | ------- |
 | [0054-spiral-matrix](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0064-minimum-path-sum) |
+| [0079-word-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0200-number-of-islands) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0463-island-perimeter](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0463-island-perimeter) |
