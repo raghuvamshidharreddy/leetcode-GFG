@@ -298,6 +298,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0079-word-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0090-subsets-ii) |
 | [0119-pascals-triangle-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0137-single-number-ii) |
@@ -644,6 +645,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0064-minimum-path-sum](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0070-climbing-stairs) |
 | [0119-pascals-triangle-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0233-number-of-digit-one](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0233-number-of-digit-one) |
