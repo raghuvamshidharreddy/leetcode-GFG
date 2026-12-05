@@ -33,6 +33,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0563-binary-tree-tilt](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0572-subtree-of-another-tree) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0700-search-in-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0897-increasing-order-search-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0993-cousins-in-binary-tree) |
@@ -121,6 +122,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0543-diameter-of-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0543-diameter-of-binary-tree) |
 | [0563-binary-tree-tilt](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0563-binary-tree-tilt) |
 | [0572-subtree-of-another-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0572-subtree-of-another-tree) |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0700-search-in-a-binary-search-tree) |
 | [0897-increasing-order-search-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0897-increasing-order-search-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0993-cousins-in-binary-tree) |
@@ -146,6 +148,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0402-remove-k-digits](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 | [0678-valid-parenthesis-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0678-valid-parenthesis-string) |
 | [0739-daily-temperatures](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0856-score-of-parentheses) |
@@ -319,6 +322,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0594-longest-harmonious-subsequence](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0594-longest-harmonious-subsequence) |
 | [0605-can-place-flowers](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0643-maximum-average-subarray-i) |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 | [0704-binary-search](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0704-binary-search) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0739-daily-temperatures](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0739-daily-temperatures) |
@@ -546,6 +550,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0215-kth-largest-element-in-an-array) |
 | [0307-range-sum-query-mutable](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0307-range-sum-query-mutable) |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 | [1763-longest-nice-substring](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1763-longest-nice-substring) |
 ## Heap (Priority Queue)
 |  |
@@ -674,6 +679,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | ------- |
 | [0402-remove-k-digits](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 | [0739-daily-temperatures](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0739-daily-temperatures) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Iterator
@@ -875,4 +881,8 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1201-ugly-number-iii) |
+## Cartesian Tree
+|  |
+| ------- |
+| [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
 <!---LeetCode Topics End-->
