@@ -1,19 +1,32 @@
+from collections import defaultdict, deque
 class Solution:
     def validArrangement(self, pairs: list[list[int]]) -> list[list[int]]:
-        into = defaultdict(list)  # into[b]: the starts of the pairs that end with b
-        for a, b in pairs:
-            into[b].append(a)
+        graph = defaultdict(deque)
+        in_deg = defaultdict(int)
+        out_deg = defaultdict(int)
 
-        exits = Counter(map(itemgetter(0), pairs))
-        last = next((b for b in into if len(into[b]) > exits[b]), pairs[0][1])  # more entries than exits, or anything on a cycle
-
-        ans, stack = [], [last]
-        while stack:
-            if starts := into[stack[-1]]:
-                stack.append(starts.pop())
-            else:
-                a = stack.pop()
-                if stack:
-                    ans.append((a, stack[-1]))
-
+        for u, v in pairs:
+            graph[u].append(v)
+            out_deg[u] += 1
+            in_deg[v] += 1
+        
+        # Pick the mandatory start node if an open Eulerian trail exists
+        start = pairs[0][0]
+        for u in out_deg:
+            if out_deg[u] - in_deg[u] == 1:
+                start = u
+                break
+        # DFS
+        route = []
+        def dfs(node):
+            while graph[node]:
+                v = graph[node].pop()
+                dfs(v)
+            route.append(node)
+        
+        dfs(start)
+        route.reverse() # reverse to get correct route
+        ans = [[route[i], route[i + 1]] for i in range(len(route) - 1)]
         return ans
+            
+            
