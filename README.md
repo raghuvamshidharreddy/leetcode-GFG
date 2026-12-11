@@ -252,6 +252,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [3561-resulting-string-after-adjacent-removals](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3983-subsequence-after-one-replacement) |
 ## Backtracking
 |  |
 | ------- |
@@ -485,6 +486,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3983-subsequence-after-one-replacement](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
