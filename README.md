@@ -281,6 +281,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0241-different-ways-to-add-parentheses](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0241-different-ways-to-add-parentheses) |
 | [0264-ugly-number-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0264-ugly-number-ii) |
 | [0292-nim-game](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0292-nim-game) |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0492-construct-the-rectangle](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0492-construct-the-rectangle) |
 | [0537-complex-number-multiplication](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0537-complex-number-multiplication) |
 | [0539-minimum-time-difference](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0539-minimum-time-difference) |
@@ -329,6 +330,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0307-range-sum-query-mutable](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0307-range-sum-query-mutable) |
 | [0332-reconstruct-itinerary](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0332-reconstruct-itinerary) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0463-island-perimeter](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0463-island-perimeter) |
 | [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0498-diagonal-traverse) |
@@ -558,6 +560,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0225-implement-stack-using-queues](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0225-implement-stack-using-queues) |
 | [0307-range-sum-query-mutable](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0307-range-sum-query-mutable) |
 | [0341-flatten-nested-list-iterator](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0341-flatten-nested-list-iterator) |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0933-number-of-recent-calls](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0933-number-of-recent-calls) |
 | [1357-apply-discount-every-n-orders](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
@@ -616,6 +619,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0187-repeated-dna-sequences](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0187-repeated-dna-sequences) |
 | [0242-valid-anagram](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0242-valid-anagram) |
 | [0264-ugly-number-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0264-ugly-number-ii) |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0496-next-greater-element-i) |
 | [0594-longest-harmonious-subsequence](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0594-longest-harmonious-subsequence) |
@@ -918,4 +922,8 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 |  |
 | ------- |
 | [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
+## Randomized
+|  |
+| ------- |
+| [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 <!---LeetCode Topics End-->
