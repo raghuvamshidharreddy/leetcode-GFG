@@ -243,6 +243,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [1446-consecutive-characters](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1446-consecutive-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1763-longest-nice-substring](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1763-longest-nice-substring) |
+| [1844-replace-all-digits-with-characters](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1844-replace-all-digits-with-characters) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2288-apply-discount-to-prices](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/2288-apply-discount-to-prices) |
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
