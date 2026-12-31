@@ -886,6 +886,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0332-reconstruct-itinerary) |
+| [1791-find-center-of-star-graph](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1791-find-center-of-star-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
