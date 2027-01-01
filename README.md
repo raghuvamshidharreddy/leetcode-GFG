@@ -586,6 +586,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 | [0136-single-number](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0187-repeated-dna-sequences) |
+| [0190-reverse-bits](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0190-reverse-bits) |
 | [1763-longest-nice-substring](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/1763-longest-nice-substring) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/3513-number-of-unique-xor-triplets-i) |
 ## Design
@@ -608,6 +609,7 @@ My LeetCode Profile -[LeetCode](https://leetcode.com/u/v_raghuvamshidharreddy/)
 ## Divide and Conquer
 |  |
 | ------- |
+| [0190-reverse-bits](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0190-reverse-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0215-kth-largest-element-in-an-array) |
 | [0307-range-sum-query-mutable](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0307-range-sum-query-mutable) |
 | [0654-maximum-binary-tree](https://github.com/raghuvamshidharreddy/leetcode-GFG/tree/master/0654-maximum-binary-tree) |
